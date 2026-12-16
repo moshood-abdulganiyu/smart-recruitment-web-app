@@ -1,0 +1,22 @@
+project_id = "smart-recruitment-platform"
+
+[api]
+enabled = true
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 15
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"
+
+[storage.buckets.resumes]
+public = false
+file_size_limit = "5MiB"
+allowed_mime_types = [
+  "application/pdf",
+  "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+]

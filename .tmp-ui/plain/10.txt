@@ -1,0 +1,67 @@
+﻿10.html xdc bytes 33962
+SmartRecruit
+CB
+Overview
+Find matches
+Jobs for you
+Applications
+Saved jobs
+Profile
+CB
+Chinedu Bello
+Financial Analyst · 4 years' experience
+Lagos · chinedu.bello@example.com
+Profile strength
+80%
+Add a phone number and salary expectation to reach 100%.
+Your CV
+PDF
+Chinedu_Bello_CV.pdf
+Uploaded 3 Dec · 2 pages · used for all your matches
+Replace CV
+Skills
+We read these from your CV. Remove any that are wrong, or add ones we missed.
+{{k.name}}
+×
+Add a skill
+Add skill
+Asked for in your matches:
++ {{g.name}}
+Work experience
+Edit
+MA
+Financial Analyst
+Meridian Advisory · Lagos
+Mar 2023 – now · Financial models, valuation reports, monthly reporting in Power BI
+RB
+Credit Officer
+Riverside Bank · Lagos
+Jan 2021 – Feb 2023 · Credit analysis, risk assessment, client relationships
+Education
+Edit
+B.Sc. Accounting, Second Class Upper
+University of Lagos · 2015 – 2019
+NYSC
+Completed 2020
+My job search
+Experience level
+Entry-level, Junior
+Employment type
+Full-time, Hybrid
+State
+Lagos
+Professions
+Finance &amp; Accounting, Banking
+Job titles
+7 selected
+Edit my search
+Contact details
+Email
+chinedu.bello@example.com
+Phone
++ Add phone number
+Salary expectation
++ Add
+Notifications
+{{n.label}}
+Log out

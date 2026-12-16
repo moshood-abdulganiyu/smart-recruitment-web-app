@@ -1,0 +1,81 @@
+﻿03.html xdc bytes 47815
+SmartRecruit
+CB
+Overview
+Find matches
+Jobs for you
+Applications
+Saved jobs
+Profile
+Find your job matches
+Tell us what you're looking for, upload your resume, then start matching.
+1
+Experience level
+What stage of your career are you at? Select all that apply.
+{{l.name}}
+{{l.hint}}
+{{l.name}}
+{{l.hint}}
+2
+Employment type
+How do you want to work? Select all that apply.
+{{e.name}}
+{{e.name}}
+3
+Location
+Where do you live? We use your state to find jobs near you.
+Country
+Select a country
+{{c}}
+State
+Select a state
+{{r}}
+City
+We'll show jobs in {{stateName}} first. Jobs in other states will still be available to you, listed separately, in case you're open to relocating.
+4
+Upload your resume
+We read it to work out which professions and job titles fit you.
+Drag your resume here, or
+choose a file
+PDF or DOCX, up to 5 MB
+Use a sample resume
+{{resume}}
+Read · Finance background, 4 years' experience
+Replace
+5
+Profession and job title
+Everything that matches your CV is ticked for you. Untick what you don't want, or use Other to add more.
+Upload your resume in step 4 to see the professions and job titles that fit you.
+Everything on your CV is ticked
+We ticked every profession and job title we found on your CV. Untick anything you don't want to be matched with.
+You've changed what we ticked from your CV.
+Tick everything from my CV again
+Profession
+{{p.name}}
+{{p.note}}
+{{p.name}}
+{{p.note}}
+Other
++ Other profession
+Add a profession that isn't on your CV
+Select a profession
+{{ap.name}}
+Add profession
+Job title
+{{titleCount}} selected
+Tick a profession above to see its job titles.
+{{g.name}}
+· {{g.note}}
+{{t.name}}
+{{t.name}}
+Other job title
++ Other job title
+Job title not on your CV? Search or type it
+Add title
+{{readyTitle}}
+{{readyText}}
+Start matching
+Start matching
+Your search
+{{r.label}}
+{{r.value}}

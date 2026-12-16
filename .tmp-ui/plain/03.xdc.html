@@ -1,0 +1,655 @@
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("e2bbd3a6-7492-4a15-8422-34b87e3d2206") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("e2bbd3a6-7492-4a15-8422-34b87e3d2206") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("e2bbd3a6-7492-4a15-8422-34b87e3d2206") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("e2bbd3a6-7492-4a15-8422-34b87e3d2206") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("aeb33b3b-f158-47d9-bea7-583b37c978ae") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("aeb33b3b-f158-47d9-bea7-583b37c978ae") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("aeb33b3b-f158-47d9-bea7-583b37c978ae") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#F6F7F9}
+a{color:#0F766E}a:hover{color:#0B5A54}
+button:disabled,select:disabled,input:disabled{opacity:.5;cursor:not-allowed}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; background: #F6F7F9; color: #101828; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+
+  <header style="background: #FFFFFF; border-bottom: 1px solid #E3E6EB">
+    <div style="padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+      <a href="SeekerOverview.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #101828">
+        <svg width="28" height="28" sc-camel-view-box="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="9" fill="none" stroke="#0F766E" stroke-width="3"></circle><circle cx="20" cy="16" r="9" fill="none" stroke="#101828" stroke-width="3"></circle></svg>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px">SmartRecruit</span>
+      </a>
+      <button type="button" aria-label="Notifications" style="margin-left: auto; width: 44px; height: 44px; border-radius: 10px; border: 1px solid #D0D5DD; background: #FFFFFF; cursor: pointer; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#344054" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg>
+      </button>
+      <a href="Profile.dc.html" aria-label="Your profile" style="width: 44px; height: 44px; border-radius: 50%; background: #0F766E; color: #FFFFFF; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; text-decoration: none">CB</a>
+    </div>
+  </header>
+
+  <div style="flex: 1; display: flex; flex-wrap: wrap; align-items: flex-start">
+    <nav aria-label="Job seeker" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+      <a href="SeekerOverview.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #344054; text-decoration: none; font-weight: 500">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>Overview</a>
+      <a href="SeekerMatchFilled.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E3E6EB; color: #101828; text-decoration: none; font-weight: 600">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>Find matches</a>
+      <a href="MatchResults.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #344054; text-decoration: none; font-weight: 500">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>Jobs for you</a>
+      <a href="Applications.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #344054; text-decoration: none; font-weight: 500">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg>Applications</a>
+      <a href="SavedJobs.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #344054; text-decoration: none; font-weight: 500">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>Saved jobs</a>
+      <a href="Profile.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #344054; text-decoration: none; font-weight: 500">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a>
+    </nav>
+
+    <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 24px 24px 64px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+      <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700">Find your job matches</h1>
+          <p style="margin: 0; font-size: 16px; color: #475467; line-height: 1.5">Tell us what you're looking for, upload your resume, then start matching.</p>
+        </div>
+
+        <section aria-labelledby="s1-h" style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; gap: 12px; align-items: flex-start">
+            <span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #101828; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">1</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <h2 id="s1-h" style="margin: 0; font-size: 19px; font-weight: 700">Experience level</h2>
+              <span style="font-size: 14px; color: #475467">What stage of your career are you at? Select all that apply.</span>
+            </div>
+          </div>
+          <div role="group" aria-label="Experience level" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px">
+            <sc-for list="{{levels}}" as="l" hint-placeholder-count="6">
+              <sc-if value="{{l.on}}" hint-placeholder-val="{{ false }}">
+                <button type="button" aria-pressed="true" sc-camel-on-click="{{l.toggle}}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 72px; padding: 14px; border-radius: 12px; border: 2px solid #0F766E; background: #E6F4F1; color: #0B5A54; text-align: left; cursor: pointer">
+                  <span style="flex: 0 0 20px; height: 20px; border-radius: 5px; background: #0F766E; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                  <span style="display: flex; flex-direction: column; gap: 3px"><strong style="font: 700 15px Inter, sans-serif">{{l.name}}</strong><span style="font: 13px/1.4 Inter, sans-serif">{{l.hint}}</span></span>
+                </button>
+              </sc-if>
+              <sc-if value="{{l.off}}" hint-placeholder-val="{{ true }}">
+                <button type="button" aria-pressed="false" sc-camel-on-click="{{l.toggle}}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 72px; padding: 14px; border-radius: 12px; border: 2px solid #E3E6EB; background: #FFFFFF; color: #101828; text-align: left; cursor: pointer">
+                  <span style="flex: 0 0 20px; height: 20px; box-sizing: border-box; border-radius: 5px; border: 2px solid #98A2B3"></span>
+                  <span style="display: flex; flex-direction: column; gap: 3px"><strong style="font: 700 15px Inter, sans-serif">{{l.name}}</strong><span style="font: 13px/1.4 Inter, sans-serif; color: #475467">{{l.hint}}</span></span>
+                </button>
+              </sc-if>
+            </sc-for>
+          </div>
+        </section>
+
+        <section aria-labelledby="s2-h" style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; gap: 12px; align-items: flex-start">
+            <span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #101828; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">2</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <h2 id="s2-h" style="margin: 0; font-size: 19px; font-weight: 700">Employment type</h2>
+              <span style="font-size: 14px; color: #475467">How do you want to work? Select all that apply.</span>
+            </div>
+          </div>
+          <div role="group" aria-label="Employment type" style="display: flex; flex-wrap: wrap; gap: 10px">
+            <sc-for list="{{emp}}" as="e" hint-placeholder-count="5">
+              <sc-if value="{{e.on}}" hint-placeholder-val="{{ false }}">
+                <button type="button" aria-pressed="true" sc-camel-on-click="{{e.toggle}}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #0F766E; background: #E6F4F1; color: #0B5A54; font: 700 15px Inter, sans-serif; cursor: pointer"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>{{e.name}}</button>
+              </sc-if>
+              <sc-if value="{{e.off}}" hint-placeholder-val="{{ true }}">
+                <button type="button" aria-pressed="false" sc-camel-on-click="{{e.toggle}}" style="min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #E3E6EB; background: #FFFFFF; color: #344054; font: 600 15px Inter, sans-serif; cursor: pointer">{{e.name}}</button>
+              </sc-if>
+            </sc-for>
+          </div>
+        </section>
+
+        <section aria-labelledby="s3-h" style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; gap: 12px; align-items: flex-start">
+            <span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #101828; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">3</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <h2 id="s3-h" style="margin: 0; font-size: 19px; font-weight: 700">Location</h2>
+              <span style="font-size: 14px; color: #475467">Where do you live? We use your state to find jobs near you.</span>
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px">
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <label for="loc-country" style="font-size: 14px; font-weight: 600; color: #344054">Country</label>
+              <sc-raw-select id="loc-country" value="{{country}}" sc-camel-on-change="{{setCountry}}" style="min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid #D0D5DD; background: #FFFFFF; font: 15px Inter, sans-serif; color: #101828">
+                <option value="">Select a country</option>
+                <sc-for list="{{countries}}" as="c" hint-placeholder-count="6"><option value="{{c}}">{{c}}</option></sc-for>
+              </sc-raw-select>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <label for="loc-state" style="font-size: 14px; font-weight: 600; color: #344054">State</label>
+              <sc-raw-select id="loc-state" value="{{region}}" sc-camel-on-change="{{setRegion}}" disabled="{{noCountry}}" style="min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid #D0D5DD; background: #FFFFFF; font: 15px Inter, sans-serif; color: #101828">
+                <option value="">Select a state</option>
+                <sc-for list="{{regions}}" as="r" hint-placeholder-count="10"><option value="{{r}}">{{r}}</option></sc-for>
+              </sc-raw-select>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <label for="loc-city" style="font-size: 14px; font-weight: 600; color: #344054">City</label>
+              <input id="loc-city" type="text" list="city-list" value="{{city}}" sc-camel-on-change="{{setCity}}" disabled="{{noRegion}}" placeholder="Start typing a city" style="min-height: 48px; padding: 0 14px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D0D5DD; font: 15px Inter, sans-serif; color: #101828">
+              <datalist id="city-list">
+                <sc-for list="{{cities}}" as="ct" hint-placeholder-count="4"><option value="{{ct}}"></option></sc-for>
+              </datalist>
+            </div>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; background: #EFF8FF; color: #1849A9">
+            <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#175CD3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v5h1"></path></svg>
+            <span style="font-size: 14px; line-height: 1.5">We'll show jobs in {{stateName}} first. Jobs in other states will still be available to you, listed separately, in case you're open to relocating.</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="s4-h" style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; gap: 12px; align-items: flex-start">
+            <span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #101828; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">4</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <h2 id="s4-h" style="margin: 0; font-size: 19px; font-weight: 700">Upload your resume</h2>
+              <span style="font-size: 14px; color: #475467">We read it to work out which professions and job titles fit you.</span>
+            </div>
+          </div>
+          <sc-if value="{{noResume}}" hint-placeholder-val="{{ true }}">
+            <label for="cv-file" sc-camel-on-drag-over="{{onDragOver}}" sc-camel-on-drop="{{onDrop}}" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; padding: 28px 20px; border-radius: 14px; border: 2px dashed #98A2B3; background: #FCFCFD; text-align: center; cursor: pointer">
+              <span style="width: 48px; height: 48px; border-radius: 14px; background: #E6F4F1; display: flex; align-items: center; justify-content: center">
+                <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"></path><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"></path></svg>
+              </span>
+              <span style="display: flex; flex-direction: column; gap: 4px; text-align: left">
+                <span style="font-size: 16px; font-weight: 600">Drag your resume here, or <span style="color: #0F766E; text-decoration: underline">choose a file</span></span>
+                <span style="font-size: 13px; color: #475467">PDF or DOCX, up to 5 MB</span>
+              </span>
+              <input id="cv-file" type="file" accept=".pdf,.doc,.docx" sc-camel-on-change="{{onFile}}" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">
+            </label>
+            <button type="button" sc-camel-on-click="{{useSample}}" style="align-self: flex-start; min-height: 40px; padding: 0; border: 0; background: none; color: #0F766E; font: 600 14px Inter, sans-serif; text-decoration: underline; cursor: pointer">Use a sample resume</button>
+          </sc-if>
+          <sc-if value="{{hasResume}}" hint-placeholder-val="{{ false }}">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px; border-radius: 12px; background: #F6F7F9">
+              <span style="flex: 0 0 44px; height: 44px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; align-items: center; justify-content: center">
+                <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path></svg>
+              </span>
+              <div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+                <strong style="font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{resume}}</strong>
+                <span style="font-size: 13px; color: #0B5A54; font-weight: 600">Read · Finance background, 4 years' experience</span>
+              </div>
+              <button type="button" sc-camel-on-click="{{removeResume}}" style="min-height: 40px; padding: 0 12px; border-radius: 8px; border: 1px solid #D0D5DD; background: #FFFFFF; color: #344054; font: 600 13px Inter, sans-serif; cursor: pointer">Replace</button>
+            </div>
+          </sc-if>
+        </section>
+
+        <section aria-labelledby="s5-h" style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; gap: 12px; align-items: flex-start">
+            <span style="flex: 0 0 32px; height: 32px; border-radius: 50%; background: #101828; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">5</span>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <h2 id="s5-h" style="margin: 0; font-size: 19px; font-weight: 700">Profession and job title</h2>
+              <span style="font-size: 14px; color: #475467">Everything that matches your CV is ticked for you. Untick what you don't want, or use Other to add more.</span>
+            </div>
+          </div>
+
+          <sc-if value="{{noResume}}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; align-items: center; gap: 12px; padding: 20px; border-radius: 12px; background: #F6F7F9; color: #475467; font-size: 15px">
+              <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+              Upload your resume in step 4 to see the professions and job titles that fit you.
+            </div>
+          </sc-if>
+
+          <sc-if value="{{hasResume}}" hint-placeholder-val="{{ false }}">
+            <sc-if value="{{autoIsCurrent}}" hint-placeholder-val="{{ true }}">
+              <div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; background: #E6F4F1; color: #0B5A54">
+                <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 20px; margin-top: 1px"><path d="M20 6 9 17l-5-5"></path></svg>
+                <div style="display: flex; flex-direction: column; gap: 2px">
+                  <strong style="font-size: 15px">Everything on your CV is ticked</strong>
+                  <span style="font-size: 14px; line-height: 1.5">We ticked every profession and job title we found on your CV. Untick anything you don't want to be matched with.</span>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{autoChanged}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px 16px; border-radius: 12px; background: #F6F7F9; color: #344054">
+                <span style="font-size: 14px">You've changed what we ticked from your CV.</span>
+                <button type="button" sc-camel-on-click="{{resetAuto}}" style="min-height: 40px; padding: 0 14px; border-radius: 8px; border: 1px solid #D0D5DD; background: #FFFFFF; color: #101828; font: 600 13px Inter, sans-serif; cursor: pointer">Tick everything from my CV again</button>
+              </div>
+            </sc-if>
+
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 14px; font-weight: 700; color: #344054">Profession</span>
+              <div role="group" aria-label="Profession" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px">
+                <sc-for list="{{profs}}" as="p" hint-placeholder-count="2">
+                  <sc-if value="{{p.on}}" hint-placeholder-val="{{ true }}">
+                    <button type="button" aria-pressed="true" sc-camel-on-click="{{p.toggle}}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 72px; padding: 14px; border-radius: 12px; border: 2px solid #0F766E; background: #E6F4F1; color: #0B5A54; text-align: left; cursor: pointer">
+                      <span style="flex: 0 0 20px; height: 20px; border-radius: 5px; background: #0F766E; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span style="display: flex; flex-direction: column; gap: 3px"><strong style="font: 700 15px Inter, sans-serif">{{p.name}}</strong><span style="font: 13px Inter, sans-serif">{{p.note}}</span></span>
+                    </button>
+                  </sc-if>
+                  <sc-if value="{{p.off}}" hint-placeholder-val="{{ false }}">
+                    <button type="button" aria-pressed="false" sc-camel-on-click="{{p.toggle}}" style="display: flex; gap: 10px; align-items: flex-start; min-height: 72px; padding: 14px; border-radius: 12px; border: 2px solid #E3E6EB; background: #FFFFFF; color: #101828; text-align: left; cursor: pointer">
+                      <span style="flex: 0 0 20px; height: 20px; box-sizing: border-box; border-radius: 5px; border: 2px solid #98A2B3"></span>
+                      <span style="display: flex; flex-direction: column; gap: 3px"><strong style="font: 700 15px Inter, sans-serif">{{p.name}}</strong><span style="font: 13px Inter, sans-serif; color: #475467">{{p.note}}</span></span>
+                    </button>
+                  </sc-if>
+                </sc-for>
+                <sc-if value="{{otherProfOpen}}" hint-placeholder-val="{{ false }}">
+                  <button type="button" aria-pressed="true" sc-camel-on-click="{{toggleOtherProf}}" style="min-height: 72px; padding: 14px; border-radius: 12px; border: 2px dashed #0F766E; background: #E6F4F1; color: #0B5A54; font: 700 15px Inter, sans-serif; text-align: left; cursor: pointer">Other</button>
+                </sc-if>
+                <sc-if value="{{otherProfClosed}}" hint-placeholder-val="{{ true }}">
+                  <button type="button" aria-pressed="false" sc-camel-on-click="{{toggleOtherProf}}" style="min-height: 72px; padding: 14px; border-radius: 12px; border: 2px dashed #98A2B3; background: #FFFFFF; color: #344054; font: 700 15px Inter, sans-serif; text-align: left; cursor: pointer">+ Other profession</button>
+                </sc-if>
+              </div>
+              <sc-if value="{{otherProfOpen}}" hint-placeholder-val="{{ false }}">
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; padding: 14px; border-radius: 12px; background: #F6F7F9">
+                  <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px">
+                    <label for="other-prof" style="font-size: 14px; font-weight: 600; color: #344054">Add a profession that isn't on your CV</label>
+                    <sc-raw-select id="other-prof" value="{{otherProf}}" sc-camel-on-change="{{setOtherProf}}" style="min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid #D0D5DD; background: #FFFFFF; font: 15px Inter, sans-serif; color: #101828">
+                      <option value="">Select a profession</option>
+                      <sc-for list="{{allProfs}}" as="ap" hint-placeholder-count="8"><option value="{{ap.id}}">{{ap.name}}</option></sc-for>
+                    </sc-raw-select>
+                  </div>
+                  <button type="button" sc-camel-on-click="{{addOtherProf}}" disabled="{{cantAddProf}}" style="min-height: 48px; padding: 0 18px; border-radius: 12px; border: 0; background: #101828; color: #FFFFFF; font: 700 14px Inter, sans-serif; cursor: pointer">Add profession</button>
+                </div>
+              </sc-if>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 16px; border-top: 1px solid #EAECF0">
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+                <span style="font-size: 14px; font-weight: 700; color: #344054">Job title</span>
+                <span style="font-size: 13px; color: #475467">{{titleCount}} selected</span>
+              </div>
+              <sc-if value="{{noGroups}}" hint-placeholder-val="{{ false }}">
+                <span style="font-size: 14px; color: #475467">Tick a profession above to see its job titles.</span>
+              </sc-if>
+              <sc-for list="{{titleGroups}}" as="g" hint-placeholder-count="2">
+                <div style="display: flex; flex-direction: column; gap: 8px">
+                  <span style="font-size: 13px; font-weight: 600; color: #475467">{{g.name}} <span style="font-weight: 500">· {{g.note}}</span></span>
+                  <div role="group" aria-label="{{g.name}} job titles" style="display: flex; flex-wrap: wrap; gap: 8px">
+                    <sc-for list="{{g.items}}" as="t" hint-placeholder-count="4">
+                      <sc-if value="{{t.on}}" hint-placeholder-val="{{ true }}">
+                        <button type="button" aria-pressed="true" sc-camel-on-click="{{t.toggle}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #0F766E; background: #E6F4F1; color: #0B5A54; font: 600 14px Inter, sans-serif; cursor: pointer"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>{{t.name}}</button>
+                      </sc-if>
+                      <sc-if value="{{t.off}}" hint-placeholder-val="{{ false }}">
+                        <button type="button" aria-pressed="false" sc-camel-on-click="{{t.toggle}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D0D5DD; background: #FFFFFF; color: #344054; font: 500 14px Inter, sans-serif; cursor: pointer">{{t.name}}</button>
+                      </sc-if>
+                    </sc-for>
+                  </div>
+                </div>
+              </sc-for>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <sc-if value="{{otherTitleOpen}}" hint-placeholder-val="{{ false }}">
+                  <button type="button" aria-pressed="true" sc-camel-on-click="{{toggleOtherTitle}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px dashed #0F766E; background: #E6F4F1; color: #0B5A54; font: 600 14px Inter, sans-serif; cursor: pointer">Other job title</button>
+                </sc-if>
+                <sc-if value="{{otherTitleClosed}}" hint-placeholder-val="{{ true }}">
+                  <button type="button" aria-pressed="false" sc-camel-on-click="{{toggleOtherTitle}}" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px dashed #98A2B3; background: #FFFFFF; color: #344054; font: 600 14px Inter, sans-serif; cursor: pointer">+ Other job title</button>
+                </sc-if>
+              </div>
+              <sc-if value="{{otherTitleOpen}}" hint-placeholder-val="{{ false }}">
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; padding: 14px; border-radius: 12px; background: #F6F7F9">
+                  <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px">
+                    <label for="other-title" style="font-size: 14px; font-weight: 600; color: #344054">Job title not on your CV? Search or type it</label>
+                    <input id="other-title" type="text" list="all-titles" value="{{otherQuery}}" sc-camel-on-change="{{setOtherQuery}}" placeholder="e.g. Equity Research Analyst" style="min-height: 48px; padding: 0 14px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D0D5DD; background: #FFFFFF; font: 15px Inter, sans-serif; color: #101828">
+                    <datalist id="all-titles">
+                      <sc-for list="{{allTitles}}" as="at" hint-placeholder-count="6"><option value="{{at}}"></option></sc-for>
+                    </datalist>
+                  </div>
+                  <button type="button" sc-camel-on-click="{{addOther}}" disabled="{{cantAddOther}}" style="min-height: 48px; padding: 0 18px; border-radius: 12px; border: 0; background: #101828; color: #FFFFFF; font: 700 14px Inter, sans-serif; cursor: pointer">Add title</button>
+                </div>
+              </sc-if>
+            </div>
+          </sc-if>
+        </section>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border-radius: 16px; background: #101828; color: #FFFFFF">
+          <div style="display: flex; flex-direction: column; gap: 4px">
+            <strong style="font-size: 17px">{{readyTitle}}</strong>
+            <span style="font-size: 14px; color: #D0D5DD">{{readyText}}</span>
+          </div>
+          <sc-if value="{{ready}}" hint-placeholder-val="{{ false }}">
+            <a href="MatchResults.dc.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 28px; border-radius: 12px; background: #2DD4BF; color: #042F2E; font-weight: 700; font-size: 17px; text-decoration: none">Start matching
+              <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+          </sc-if>
+          <sc-if value="{{notReady}}" hint-placeholder-val="{{ true }}">
+            <button type="button" disabled="" style="min-height: 52px; padding: 0 28px; border-radius: 12px; border: 0; background: #2DD4BF; color: #042F2E; font: 700 17px Inter, sans-serif">Start matching</button>
+          </sc-if>
+        </div>
+      </div>
+
+      <aside aria-labelledby="sum-h" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E6EB; display: flex; flex-direction: column; gap: 4px">
+        <h2 id="sum-h" style="margin: 0 0 8px; font-size: 17px; font-weight: 700">Your search</h2>
+        <sc-for list="{{summary}}" as="r" hint-placeholder-count="6">
+          <div style="display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid #EAECF0">
+            <sc-if value="{{r.done}}" hint-placeholder-val="{{ false }}">
+              <span style="flex: 0 0 20px; height: 20px; border-radius: 50%; background: #0F766E; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            </sc-if>
+            <sc-if value="{{r.todo}}" hint-placeholder-val="{{ true }}">
+              <span style="flex: 0 0 20px; height: 20px; box-sizing: border-box; border-radius: 50%; border: 2px solid #98A2B3"></span>
+            </sc-if>
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+              <span style="font-size: 13px; font-weight: 600; color: #475467">{{r.label}}</span>
+              <span style="font-size: 14px; color: #101828; line-height: 1.4">{{r.value}}</span>
+            </div>
+          </div>
+        </sc-for>
+      </aside>
+    </main>
+  </div>
+</div>
+</x-dc>

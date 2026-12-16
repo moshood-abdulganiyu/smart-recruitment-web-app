@@ -1,0 +1,31 @@
+﻿01.html xdc bytes 23315
+SmartRecruit
+{{sideTitle}}
+{{sideText}}
+{{p}}
+← Back to home
+{{t.label}}
+{{t.label}}
+I am
+{{r.label}}
+{{r.hint}}
+{{r.label}}
+{{r.hint}}
+The resume you uploaded will be added to your account.
+Full name
+Company name
+Your name
+{{emailLabel}}
+Password
+Forgot password?
+At least 8 characters.
+{{ctaLabel}}
+or
+Continue with Google
+By signing up you agree to our
+Terms
+and
+Privacy Policy
+.
+{{switchText}}
+{{switchLabel}}

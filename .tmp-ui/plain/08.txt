@@ -1,0 +1,29 @@
+﻿08.html xdc bytes 25518
+SmartRecruit
+CB
+Overview
+Find matches
+Jobs for you
+Applications
+Saved jobs
+Profile
+Applications
+Every job you applied for, and where it is right now.
+{{f.label}}
+{{f.label}}
+Nothing here yet
+No applications match this filter.
+Find jobs to apply for
+{{a.logo}}
+{{a.title}}
+{{a.company}} · {{a.state}}
+Applied {{a.applied}}
+{{a.score}}% match
+{{a.status}}
+{{st.label}}
+{{a.nextTitle}}
+{{a.next}}
+View job
+Accept offer
+Withdraw application
+Undo withdraw
