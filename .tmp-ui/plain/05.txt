@@ -1,0 +1,65 @@
+﻿05.html xdc bytes 35575
+SmartRecruit
+CB
+Overview
+Find matches
+Jobs for you
+Applications
+Saved jobs
+Profile
+{{jobCount}} jobs found for you
+Choose a job you like to see how your skills compare.
+Edit my search
+Your search:
+Finance &amp; Accounting, Banking
+Entry-level, Junior
+Full-time, Hybrid
+Lagos
+7 job titles
+Available jobs
+{{f.label}}
+{{f.label}}
+{{grp.title}}
+{{grp.note}}
+{{j.logo}}
+{{j.title}}
+{{j.company}}
+{{j.location}} · {{j.type}} · {{j.level}}
+Outside your state · {{j.state}}
+Posted {{j.posted}}
+Viewing your match →
+{{j.logo}}
+{{j.title}}
+{{j.company}}
+{{j.location}} · {{j.type}} · {{j.level}}
+Outside your state · {{j.state}}
+{{j.score}}% match
+Posted {{j.posted}}
+{{j.cta}}
+Pick a job you like
+Look through the jobs and choose the one you prefer. We'll then show how your skills and experience compare with what the employer is asking for.
+{{sel.logo}}
+{{sel.title}}
+{{sel.company}}
+{{sel.location}} · {{sel.type}} · {{sel.level}} · {{sel.salary}}
+{{sel.score}}%
+match
+{{sel.verdict}}
+You have {{sel.haveCount}} of the {{sel.reqCount}} skills this employer asked for.
+How you compare
+{{fct.label}}
+{{fct.detail}}
+Fits
+Partly
+Skills you have
+{{sk}}
+Skills to work on
+{{sk}}
+None — you have every skill they asked for.
+About the role
+{{sel.about}}
+View full job description →
+Apply with my CV
+Saved
+Save job
+Back to jobs
